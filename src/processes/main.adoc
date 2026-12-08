@@ -1,5 +1,5 @@
 = Payment processes
-Agency of Public Management and eGovernment (Difi)
+The Norwegian Agency for Public and Financial Management (DFØ)
 :description: Definition of processes for payment.
 :doctype: book
 :icons: font
@@ -11,6 +11,20 @@ Agency of Public Management and eGovernment (Difi)
 {description}
 
 :leveloffset: +1
+
+= Change history
+
+[cols="1,4,1", options="header"]
+|===
+| Date
+| Description
+| Author
+
+| 2027-05-18
+a|
+* Author updated from Difi to DFØ.
+| Siw M. Meckelborg
+|===
 
 include::documenttypes.adoc[]
 
